@@ -1,56 +1,72 @@
 {
   "deals": [
     {
-      "destination": "Las Palmas, Gran Canaria",
-      "dates": "23\u201326 November \u00b7 3 nights",
-      "property": "Las Palmas Nest Hostel",
-      "review_score": 9.0,
-      "typical_high_c": 24.2,
-      "utility_score": 7.8,
-      "outbound_api": "https://services-api.ryanair.com/farfnd/v4/oneWayFares?departureAirportIataCode=DUB&arrivalAirportIataCode=LPA&outboundDepartureDateFrom=2026-11-23&outboundDepartureDateTo=2026-11-23&currency=EUR",
-      "return_api": "https://services-api.ryanair.com/farfnd/v4/oneWayFares?departureAirportIataCode=LPA&arrivalAirportIataCode=DUB&outboundDepartureDateFrom=2026-11-26&outboundDepartureDateTo=2026-11-26&currency=EUR",
-      "stay_api": "https://prod.apigee.hostelworld.com/legacy-hwapi-service/2.2/properties/328692/availability/?date-start=2026-11-23&num-nights=3&number-of-guests=1&application=web&currency=EUR",
-      "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=LPA&isReturn=true&departureDateFrom=2026-11-23&departureDateTo=2026-11-23&returnDateFrom=2026-11-26&returnDateTo=2026-11-26&budget=200",
-      "stay_url": "https://www.hostelworld.com/hostels/p/328692/las-palmas-nest-hostel/?from=2026-11-23&to=2026-11-26&guests=1&currency=EUR",
+      "destination": "Malta",
+      "dates": "7\u201310 December \u00b7 3 nights",
+      "property": "224 Boutique Hostel",
+      "review_score": 9.5,
+      "typical_high_c": 20.9,
+      "utility_score": 8.1,
+      "mandatory_tax_eur": 4.5,
+      "outbound_api": "https://services-api.ryanair.com/farfnd/v4/oneWayFares?departureAirportIataCode=DUB&arrivalAirportIataCode=MLA&outboundDepartureDateFrom=2026-12-07&outboundDepartureDateTo=2026-12-07&currency=EUR",
+      "return_api": "https://services-api.ryanair.com/farfnd/v4/oneWayFares?departureAirportIataCode=MLA&arrivalAirportIataCode=DUB&outboundDepartureDateFrom=2026-12-10&outboundDepartureDateTo=2026-12-10&currency=EUR",
+      "stay_api": "https://prod.apigee.hostelworld.com/legacy-hwapi-service/2.2/properties/337344/availability/?date-start=2026-12-07&num-nights=3&number-of-guests=1&application=web&currency=EUR",
+      "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=MLA&isReturn=true&departureDateFrom=2026-12-07&departureDateTo=2026-12-07&returnDateFrom=2026-12-10&returnDateTo=2026-12-10&budget=200",
+      "stay_url": "https://www.hostelworld.com/hostels/p/337344/224-boutique-hostel/?from=2026-12-07&to=2026-12-10&guests=1&currency=EUR",
       "flight": {
-        "total_eur": 140.98,
-        "outbound": "FR94 \u00b7 15:40\u201320:00",
-        "return": "FR7127 \u00b7 10:50\u201315:10"
+        "total_eur": 106.98,
+        "outbound": "FR7235 \u00b7 05:55\u201310:35",
+        "return": "FR7236 \u00b7 10:50\u201313:45"
       },
       "accommodation": {
-        "total_eur": 52.71,
-        "room_type": "Standard 12 Bed Mixed Dorm",
-        "availability": 8,
-        "cancellation": "This property has a 30 day cancellation policy. Failure to cancel within this time will result in a cancellation charge equal to the first night of your stay, unless otherwise stated (see 'Things to Note' information)."
+        "total_eur": 52.5,
+        "room_type": "Standard 6 Bed Mixed Dorm Ensuite",
+        "availability": 22,
+        "cancellation": "If you cancel your booking before 23:59 3rd Dec 2026 (CET) your deposit will be refunded to your payment card. If you cancel after 23:59 3rd Dec 2026 (CET) or in the event of a no-show, your deposit will not be refunded and the total of the first night's accommodation will be charged to your payment card, unless otherwise stated (see 'Things to Note' information). Please note that cancellations must be made directly within your booking in My Account."
       },
-      "flight_total_eur": 140.98,
-      "stay_total_eur": 52.71,
-      "combined_total_eur": 193.69,
-      "budget_headroom_eur": 6.31,
-      "mandatory_tax_eur": 0.0,
-      "room_type": "Standard 12 Bed Mixed Dorm",
-      "outbound": "FR94 \u00b7 15:40\u201320:00",
-      "return": "FR7127 \u00b7 10:50\u201315:10",
-      "checked_at": "2026-11-19T17:19:41+00:00"
+      "flight_total_eur": 106.98,
+      "stay_total_eur": 52.5,
+      "combined_total_eur": 163.98,
+      "budget_headroom_eur": 36.02,
+      "room_type": "Standard 6 Bed Mixed Dorm Ensuite",
+      "outbound": "FR7235 \u00b7 05:55\u201310:35",
+      "return": "FR7236 \u00b7 10:50\u201313:45",
+      "checked_at": "2026-11-26T07:18:52+00:00"
+    },
+    {
+      "destination": "Lisbon",
+      "dates": "5\u20138 December \u00b7 3 nights",
+      "property": "LISBON GAMBORI",
+      "review_score": 10.0,
+      "typical_high_c": 18.1,
+      "utility_score": 8.08,
+      "mandatory_tax_eur": 12.0,
+      "outbound_api": "https://services-api.ryanair.com/farfnd/v4/oneWayFares?departureAirportIataCode=DUB&arrivalAirportIataCode=LIS&outboundDepartureDateFrom=2026-12-05&outboundDepartureDateTo=2026-12-05&currency=EUR",
+      "return_api": "https://services-api.ryanair.com/farfnd/v4/oneWayFares?departureAirportIataCode=LIS&arrivalAirportIataCode=DUB&outboundDepartureDateFrom=2026-12-08&outboundDepartureDateTo=2026-12-08&currency=EUR",
+      "stay_api": "https://prod.apigee.hostelworld.com/legacy-hwapi-service/2.2/properties/340870/availability/?date-start=2026-12-05&num-nights=3&number-of-guests=1&application=web&currency=EUR",
+      "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=LIS&isReturn=true&departureDateFrom=2026-12-05&departureDateTo=2026-12-05&returnDateFrom=2026-12-08&returnDateTo=2026-12-08&budget=200",
+      "stay_url": "https://www.hostelworld.com/hostels/p/340870/lisbon-gambori/?from=2026-12-05&to=2026-12-08&guests=1&currency=EUR",
+      "flight": {
+        "total_eur": 74.98,
+        "outbound": "FR7138 \u00b7 17:15\u201320:05",
+        "return": "FR651 \u00b7 09:35\u201312:25"
+      },
+      "accommodation": {
+        "total_eur": 62.0,
+        "room_type": "Standard 4 Bed Female Dorm",
+        "availability": 4,
+        "cancellation": "If you cancel your booking before 23:59 1st Dec 2026 (WET) your deposit will be refunded to your payment card. If you cancel after 23:59 1st Dec 2026 (WET) or in the event of a no-show, your deposit will not be refunded and the total of the first night's accommodation will be charged to your payment card, unless otherwise stated (see 'Things to Note' information). Please note that cancellations must be made directly within your booking in My Account."
+      },
+      "flight_total_eur": 74.98,
+      "stay_total_eur": 62.0,
+      "combined_total_eur": 148.98,
+      "budget_headroom_eur": 51.02,
+      "room_type": "Standard 4 Bed Female Dorm",
+      "outbound": "FR7138 \u00b7 17:15\u201320:05",
+      "return": "FR651 \u00b7 09:35\u201312:25",
+      "checked_at": "2026-11-26T07:18:52+00:00"
     }
   ],
-  "source_errors": [
-    {
-      "destination": "Alicante",
-      "error": "list index out of range"
-    },
-    {
-      "destination": "M\u00e1laga",
-      "error": "list index out of range"
-    },
-    {
-      "destination": "Faro",
-      "error": "list index out of range"
-    },
-    {
-      "destination": "Alcal\u00e1, Tenerife",
-      "error": "list index out of range"
-    }
-  ],
-  "checked_at": "2026-11-19T17:19:41+00:00"
+  "source_errors": [],
+  "checked_at": "2026-11-26T07:18:52+00:00"
 }
