@@ -14,24 +14,24 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=MLA&isReturn=true&departureDateFrom=2026-12-07&departureDateTo=2026-12-07&returnDateFrom=2026-12-10&returnDateTo=2026-12-10&budget=200",
       "stay_url": "https://www.hostelworld.com/hostels/p/337344/224-boutique-hostel/?from=2026-12-07&to=2026-12-10&guests=1&currency=EUR",
       "flight": {
-        "total_eur": 102.98,
+        "total_eur": 109.98,
         "outbound": "FR7235 \u00b7 05:55\u201310:35",
         "return": "FR7236 \u00b7 10:50\u201313:45"
       },
       "accommodation": {
         "total_eur": 52.5,
         "room_type": "Standard 6 Bed Mixed Dorm Ensuite",
-        "availability": 24,
+        "availability": 23,
         "cancellation": "If you cancel your booking before 23:59 3rd Dec 2026 (CET) your deposit will be refunded to your payment card. If you cancel after 23:59 3rd Dec 2026 (CET) or in the event of a no-show, your deposit will not be refunded and the total of the first night's accommodation will be charged to your payment card, unless otherwise stated (see 'Things to Note' information). Please note that cancellations must be made directly within your booking in My Account."
       },
-      "flight_total_eur": 102.98,
+      "flight_total_eur": 109.98,
       "stay_total_eur": 52.5,
-      "combined_total_eur": 159.98,
-      "budget_headroom_eur": 40.02,
+      "combined_total_eur": 166.98,
+      "budget_headroom_eur": 33.02,
       "room_type": "Standard 6 Bed Mixed Dorm Ensuite",
       "outbound": "FR7235 \u00b7 05:55\u201310:35",
       "return": "FR7236 \u00b7 10:50\u201313:45",
-      "checked_at": "2026-11-29T16:54:27+00:00"
+      "checked_at": "2026-11-30T21:19:38+00:00"
     },
     {
       "destination": "Lisbon",
@@ -47,9 +47,9 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=LIS&isReturn=true&departureDateFrom=2026-12-05&departureDateTo=2026-12-05&returnDateFrom=2026-12-08&returnDateTo=2026-12-08&budget=200",
       "stay_url": "https://www.hostelworld.com/hostels/p/340870/lisbon-gambori/?from=2026-12-05&to=2026-12-08&guests=1&currency=EUR",
       "flight": {
-        "total_eur": 77.98,
-        "outbound": "FR7138 \u00b7 17:15\u201320:05",
-        "return": "FR651 \u00b7 09:35\u201312:25"
+        "total_eur": 104.98,
+        "outbound": "FR7328 \u00b7 12:15\u201315:05",
+        "return": "FR673 \u00b7 20:15\u201323:05"
       },
       "accommodation": {
         "total_eur": 62.0,
@@ -57,14 +57,14 @@
         "availability": 4,
         "cancellation": "If you cancel your booking before 23:59 1st Dec 2026 (WET) your deposit will be refunded to your payment card. If you cancel after 23:59 1st Dec 2026 (WET) or in the event of a no-show, your deposit will not be refunded and the total of the first night's accommodation will be charged to your payment card, unless otherwise stated (see 'Things to Note' information). Please note that cancellations must be made directly within your booking in My Account."
       },
-      "flight_total_eur": 77.98,
+      "flight_total_eur": 104.98,
       "stay_total_eur": 62.0,
-      "combined_total_eur": 151.98,
-      "budget_headroom_eur": 48.02,
+      "combined_total_eur": 178.98,
+      "budget_headroom_eur": 21.02,
       "room_type": "Standard 4 Bed Female Dorm",
-      "outbound": "FR7138 \u00b7 17:15\u201320:05",
-      "return": "FR651 \u00b7 09:35\u201312:25",
-      "checked_at": "2026-11-29T16:54:27+00:00"
+      "outbound": "FR7328 \u00b7 12:15\u201315:05",
+      "return": "FR673 \u00b7 20:15\u201323:05",
+      "checked_at": "2026-11-30T21:19:38+00:00"
     },
     {
       "destination": "Arrecife, Lanzarote",
@@ -79,9 +79,9 @@
       "flight_url": "https://www.ryanair.com/ie/en/fare-finder?originIata=DUB&destinationIata=ACE&isReturn=true&departureDateFrom=2026-12-08&departureDateTo=2026-12-08&returnDateFrom=2026-12-12&returnDateTo=2026-12-12&budget=200",
       "stay_url": "https://www.hostelworld.com/pwa/hosteldetails.php/La-Casita-de-Arrecife/Arrecife/339617?from=2026-12-08&to=2026-12-12&guests=1&currency=EUR",
       "flight": {
-        "total_eur": 82.58,
+        "total_eur": 66.72,
         "outbound": "FR5910 \u00b7 16:00\u201320:10",
-        "return": "FR7200 \u00b7 07:10\u201311:20"
+        "return": "FR5911 \u00b7 20:30\u201300:40"
       },
       "accommodation": {
         "total_eur": 116.0,
@@ -89,22 +89,30 @@
         "availability": 3,
         "cancellation": "If you cancel your booking before 23:59 6th Dec 2026 (WET) your deposit will be refunded to your payment card. If you cancel after 23:59 6th Dec 2026 (WET) or in the event of a no-show, your deposit will not be refunded and the total of the first night's accommodation will be charged to your payment card, unless otherwise stated (see 'Things to Note' information). Please note that cancellations must be made directly within your booking in My Account."
       },
-      "flight_total_eur": 82.58,
+      "flight_total_eur": 66.72,
       "stay_total_eur": 116.0,
-      "combined_total_eur": 198.58,
-      "budget_headroom_eur": 1.42,
+      "combined_total_eur": 182.72,
+      "budget_headroom_eur": 17.28,
       "mandatory_tax_eur": 0.0,
       "room_type": "Basic 4 Bed Female Dorm",
       "outbound": "FR5910 \u00b7 16:00\u201320:10",
-      "return": "FR7200 \u00b7 07:10\u201311:20",
-      "checked_at": "2026-11-29T16:54:27+00:00"
+      "return": "FR5911 \u00b7 20:30\u201300:40",
+      "checked_at": "2026-11-30T21:19:38+00:00"
     }
   ],
   "source_errors": [
     {
+      "destination": "Alicante",
+      "error": "list index out of range"
+    },
+    {
       "destination": "Faro",
+      "error": "list index out of range"
+    },
+    {
+      "destination": "Alcal\u00e1, Tenerife",
       "error": "list index out of range"
     }
   ],
-  "checked_at": "2026-11-29T16:54:27+00:00"
+  "checked_at": "2026-11-30T21:19:38+00:00"
 }
